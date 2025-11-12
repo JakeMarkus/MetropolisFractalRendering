@@ -1,5 +1,5 @@
 # The Metropolis Algorithm Rendering Fractals.
 
-![MandelBrot]([https://github.com/JakeMarkus/MetropolisFractalRendering/blob/main/mandelbrot_2e8.png])
+![Mandelbrot](https://raw.githubusercontent.com/JakeMarkus/MetropolisFractalRendering/main/mandelbrot_2e8.png "Metropolis-sampled Mandelbrot set")
 
-This is for the final project of Engs27 with George Cybenko. 
+This project implements the Metropolis algorithm to render fractals for the final project of ENGS27 with George Cybenko. 
